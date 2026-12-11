@@ -9,6 +9,10 @@ The code behind my portfolio site, with a Supabase-backed admin for managing pro
 
 ---
 
+## Shared design system
+
+The [Emotive Dynamics component library](public/design-system/README.md) lives in `public/design-system`. Other projects can install that folder as a local package or link the deployed CSS. Open the [component catalog](https://www.lassor.com/original/design-system/index.html) after deploying this checkout.
+
 ## How it works
 
 Next.js 15 app for Lassor’s original retro-desktop portfolio (served under `/original`). Public pages are React server components that read live content from Supabase and are styled by `app/styles/site.css`; a fully authenticated `/admin` dashboard manages projects (CRUD + uploads + preview).

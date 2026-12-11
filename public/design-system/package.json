@@ -1,0 +1,9 @@
+{
+  "name": "@emotive-dynamics/design-system",
+  "version": "0.1.0",
+  "description": "Shared sidebar, action row and card column for application workspaces",
+  "style": "src/system.css",
+  "exports": { "./styles.css": "./src/system.css" },
+  "files": ["src/system.css", "README.md"],
+  "scripts": { "start": "python3 -m http.server --bind 127.0.0.1 8080" }
+}
